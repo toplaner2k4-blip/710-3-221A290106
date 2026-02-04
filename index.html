@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Đồng hồ đếm ngược 10 phút</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Đồng hồ đếm ngược</h1>
+    <div id="timer" class="timer">10:00</div>
+    <p class="note">Thời gian sẽ tự động đếm ngược từ 10 phút</p>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>Hết thời gian!</h2>
+      <p>10 phút đã trôi qua.</p>
+      <button id="closeModal">Đóng</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
